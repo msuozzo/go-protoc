@@ -1,0 +1,3 @@
+internal/wasm/module.go linguist-generated
+internal/wasm/module.dat linguist-generated
+cmd/protoc/wkt/** linguist-vendored
